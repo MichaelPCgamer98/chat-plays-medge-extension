@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 310px;
+  margin: 0;
+  padding: 16px;
+  color: #e7e7ea;
+  background: #111216;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.command-board {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.top-controls {
+  display: grid;
+  grid-template-columns: 48px minmax(142px, 1fr) 92px;
+  gap: 12px;
+  align-items: center;
+}
+
+.utility-controls,
+.action-controls,
+.down-controls {
+  display: grid;
+  gap: 7px;
+}
+
+.action-controls {
+  grid-template-columns: 1fr 1fr;
+}
+
+.jump-button {
+  grid-column: 1 / -1;
+  height: 48px;
+}
+
+.movement-pad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(40px, 1fr));
+  grid-template-rows: repeat(4, 38px);
+  gap: 6px;
+}
+
+.w-hold {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.move-a {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.move-w {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.move-d {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.w-release {
+  grid-column: 1;
+  grid-row: 3;
+}
+
+.move-s {
+  grid-column: 2;
+  grid-row: 3;
+}
+
+.lower-controls {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.down-controls button {
+  height: 32px;
+  font-size: 10px;
+}
+
+.down-controls .down-button {
+  height: 44px;
+  font-size: 22px;
+}
+
+.look-pad {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(34px, 1fr));
+  grid-template-rows: repeat(3, 38px);
+  gap: 6px;
+}
+
+.look-up {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.look-left {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.look-left-small {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.look-center {
+  grid-column: 3;
+  grid-row: 2;
+  display: grid;
+  place-items: center;
+  color: #777a83;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.look-right-small {
+  grid-column: 4;
+  grid-row: 2;
+}
+
+.look-right {
+  grid-column: 5;
+  grid-row: 2;
+}
+
+.look-down {
+  grid-column: 3;
+  grid-row: 3;
+}
+
+button {
+  min-width: 0;
+  height: 38px;
+  padding: 0 7px;
+  border: 1px solid #3c3f48;
+  border-radius: 7px;
+  color: #f4f4f5;
+  background: linear-gradient(#2c2e35, #22242a);
+  box-shadow:
+    0 3px 0 #090a0c,
+    inset 0 1px 0 rgb(255 255 255 / 8%);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+}
+
+button:hover {
+  border-color: #696d7a;
+  background: linear-gradient(#393c45, #292c33);
+}
+
+button:active {
+  translate: 0 2px;
+  box-shadow:
+    0 1px 0 #090a0c,
+    inset 0 1px 3px rgb(0 0 0 / 30%);
+}
+
+button:focus-visible {
+  outline: 2px solid #a970ff;
+  outline-offset: 2px;
+}
+
+#status {
+  min-height: 18px;
+  margin: 16px 0 0;
+  color: #a7a9b0;
+  font-size: 12px;
+}

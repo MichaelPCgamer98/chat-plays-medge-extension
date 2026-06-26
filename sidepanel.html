@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chat Commands</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <h1>Chat Commands</h1>
+
+  <div id="command-list" class="command-board">
+  <div class="top-controls">
+    <div class="utility-controls">
+      <button data-command="!tab" title="Tab">TAB</button>
+      <button data-command="!q" title="Q">Q</button>
+    </div>
+
+    <div class="movement-pad">
+      <button
+        class="w-hold"
+        data-command="!wh"
+        title="Hold W"
+      >
+        HOLD
+      </button>
+
+      <button class="move-a" data-command="!a" title="A">A</button>
+      <button class="move-w" data-command="!w" title="W">W</button>
+      <button class="move-d" data-command="!d" title="D">D</button>
+
+      <button
+        class="w-release"
+        data-command="!wr"
+        title="Release W"
+      >
+        REL
+      </button>
+
+      <button class="move-s" data-command="!s" title="S">S</button>
+    </div>
+
+    <div class="action-controls">
+      <button data-command="!atk" title="Attack">ATK</button>
+      <button data-command="!grab" title="Grab">GRB</button>
+
+      <button
+        class="jump-button"
+        data-command="!j"
+        title="Jump"
+      >
+        JUMP
+      </button>
+    </div>
+  </div>
+
+  <div class="lower-controls">
+    <div class="down-controls">
+      <button data-command="!downhold" title="Hold Down">HOLD</button>
+
+      <button
+        class="down-button"
+        data-command="!down"
+        title="Down"
+      >
+        ↓
+      </button>
+
+      <button data-command="!downrelease" title="Release Down">
+        REL
+      </button>
+    </div>
+
+    <div class="look-pad">
+      <button
+        class="look-up"
+        data-command="!lu"
+        title="Look Up"
+      >
+        ↑
+      </button>
+
+      <button
+        class="look-left"
+        data-command="!ll"
+        title="Look Left"
+      >
+        ←
+      </button>
+
+      <button
+        class="look-left-small"
+        data-command="!lls"
+        title="Look Left Small"
+      >
+        ‹
+      </button>
+
+      <div class="look-center">LOOK</div>
+
+      <button
+        class="look-right-small"
+        data-command="!lrs"
+        title="Look Right Small"
+      >
+        ›
+      </button>
+
+      <button
+        class="look-right"
+        data-command="!lr"
+        title="Look Right"
+      >
+        →
+      </button>
+
+      <button
+        class="look-down"
+        data-command="!ld"
+        title="Look Down"
+      >
+        ↓
+      </button>
+    </div>
+  </div>
+</div>
+
+  <p id="status" aria-live="polite"></p>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
